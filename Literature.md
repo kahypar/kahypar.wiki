@@ -6,7 +6,18 @@ Y. Akhremtsev, T. Heuer, P. Sanders, and S. Schlag. Engineering a direct k-way H
 
 S. Schlag, V. Henne, T. Heuer, H. Meyerhenke, P. Sanders, and C. Schulz. k-way Hypergraph Partitioning via n-Level Recursive Bisection. In 18th Workshop on Algorithm Engineering and Experiments (ALENEX), pages 53–67, 2016.
 
+### Technical Reports
+
+T. Heuer, P. Sanders, S. Schlag. Network Flow-Based Refinement for Multilevel Hypergraph Partitioning. 	
+arXiv:1802.03587, 2018.
+	
+S. Schlag, V. Henne, T. Heuer, H. Meyerhenke, P, Sanders, C. Schulz. k-way Hypergraph Partitioning via n-Level Recursive Bisection, arXiv:1511.03137, 2015.
+	
+V. Henne, H. Meyerhenke, P. Sanders, S. Schlag, C. Schulz. n-Level Hypergraph Partitioning, arXiv:1505.00693, 2015
+
 ### Theses
+
+T. Heuer. High Quality Hypergraph Partitioning via Max-Flow-Min-Cut Computations, 2018
 
 T. Heuer. Engineering Initial Partitioning Algorithms for direct k-way Hypergraph Partitioning, 2015
 
