@@ -10,6 +10,8 @@ S. Schlag, V. Henne, T. Heuer, H. Meyerhenke, P. Sanders, and C. Schulz. k-way H
 
 T. Heuer, P. Sanders, S. Schlag. Network Flow-Based Refinement for Multilevel Hypergraph Partitioning. 	
 arXiv:1802.03587, 2018.
+
+R. Andre, C. Schulz, S. Schlag. Memetic Multilevel Hypergraph Partitioning. arXiv:1710.01968, 2017
 	
 S. Schlag, V. Henne, T. Heuer, H. Meyerhenke, P, Sanders, C. Schulz. k-way Hypergraph Partitioning via n-Level Recursive Bisection, arXiv:1511.03137, 2015.
 	
@@ -18,6 +20,8 @@ V. Henne, H. Meyerhenke, P. Sanders, S. Schlag, C. Schulz. n-Level Hypergraph Pa
 ### Theses
 
 T. Heuer. High Quality Hypergraph Partitioning via Max-Flow-Min-Cut Computations, 2018
+
+R. Andre. Evolutionary Hypergraph Partitioning, 2017
 
 T. Heuer. Engineering Initial Partitioning Algorithms for direct k-way Hypergraph Partitioning, 2015
 
