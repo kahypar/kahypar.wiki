@@ -1,5 +1,9 @@
 ### Publications
 
+T. Heuer, P. Sanders, and S. Schlag. Network Flow-Based Refinement for Multilevel Hypergraph
+Partitioning, ACM Journal of Experimental Algorithmics (JEA), Special Issue for selected papers
+from SEA 2018, in press
+
 R. Andre, C. Schulz, S. Schlag. Memetic Multilevel Hypergraph Partitioning. In Genetic and Evolutionary Computation Conference (GECCO), 2018
 
 T. Heuer, P. Sanders, S. Schlag. Network Flow-Based Refinement for Multilevel Hypergraph Partitioning. In 17th International Symposium on Experimental Algorithms (SEA), 2018.
